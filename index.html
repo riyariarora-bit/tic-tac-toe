@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ef">
+  <title>Tic Tac Toe — Take your turn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Tic Tac Toe home"><span class="brand-icon">✳</span> little<span>games</span></a>
+      <span class="round-label"><span class="live-dot"></span> THE CLASSIC</span>
+    </header>
+
+    <section class="game" aria-labelledby="title">
+      <div class="intro">
+        <p class="eyebrow">A LITTLE FRIENDLY COMPETITION</p>
+        <h1 id="title">Tic tac <span>toe.</span></h1>
+        <p class="subtitle">Three in a row. You know the drill.</p>
+      </div>
+
+      <div class="scoreboard" aria-label="Score">
+        <div class="player-card active" id="playerX">
+          <span class="player-symbol x-symbol">×</span>
+          <div class="player-info"><span class="player-name">PLAYER 1</span><span class="player-turn" id="turnX">YOUR TURN</span></div>
+          <strong class="score" id="scoreX">0</strong>
+        </div>
+        <div class="score-divider"><span>VS</span></div>
+        <div class="player-card" id="playerO">
+          <span class="player-symbol o-symbol">○</span>
+          <div class="player-info"><span class="player-name">PLAYER 2</span><span class="player-turn" id="turnO">WAITING</span></div>
+          <strong class="score" id="scoreO">0</strong>
+        </div>
+      </div>
+
+      <div class="status" id="status" aria-live="polite"><span class="status-mark">×</span> Player 1, it's your move</div>
+      <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+        <button class="cell" role="gridcell" data-index="0" aria-label="Row 1, column 1, empty"></button>
+        <button class="cell" role="gridcell" data-index="1" aria-label="Row 1, column 2, empty"></button>
+        <button class="cell" role="gridcell" data-index="2" aria-label="Row 1, column 3, empty"></button>
+        <button class="cell" role="gridcell" data-index="3" aria-label="Row 2, column 1, empty"></button>
+        <button class="cell" role="gridcell" data-index="4" aria-label="Row 2, column 2, empty"></button>
+        <button class="cell" role="gridcell" data-index="5" aria-label="Row 2, column 3, empty"></button>
+        <button class="cell" role="gridcell" data-index="6" aria-label="Row 3, column 1, empty"></button>
+        <button class="cell" role="gridcell" data-index="7" aria-label="Row 3, column 2, empty"></button>
+        <button class="cell" role="gridcell" data-index="8" aria-label="Row 3, column 3, empty"></button>
+      </div>
+      <div class="controls">
+        <button class="reset-button" id="resetButton"><span aria-hidden="true">↻</span> Play again</button>
+        <button class="quiet-button" id="scoreReset">Reset score</button>
+      </div>
+      <p class="hint">TAKE TURNS · GET THREE IN A ROW · HAVE FUN</p>
+    </section>
+    <footer>Made for one more round <span>✳</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
